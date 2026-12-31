@@ -1,7 +1,7 @@
 // Settings for Hetauda Dental Home. Change the text between the quotes, save, and upload again.
 window.SITE = {
   // WhatsApp number that receives bookings: country code first, no plus sign or spaces
-  whatsapp: "9779765330898",
+  whatsapp: "9779860293914",
 
   // How many days ahead people can book
   bookingDays: 60,
